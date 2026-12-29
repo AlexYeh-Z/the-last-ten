@@ -1,0 +1,20 @@
+{
+  "name": "the-last-ten",
+  "version": "1.0.0",
+  "description": "The last ten tissues. A reproducible study of one-handed pulls from rigid boxes and soft packs.",
+  "license": "MIT",
+  "private": true,
+  "repository": "github:AlexYeh-Z/the-last-ten",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "study": "node study/run.js",
+    "build": "node tools/figures.js && node tools/models.js && node tools/build.js",
+    "reproduce": "npm run study && npm run build",
+    "verify": "node tools/verify.js && npm test && python3 audit/review.py",
+    "example": "node tools/check-log.js examples/synthetic.csv",
+    "test:browser": "node test/browser.js",
+    "movies": "node tools/movies.js",
+    "brief": "node tools/brief.js --proof"
+  }
+}

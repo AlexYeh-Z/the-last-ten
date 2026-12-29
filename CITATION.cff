@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this release and the original tables when using the published measurements. Give the package format, study arm, angle and observation window."
+title: "The Last Ten — One-handed tissue dispensing from rigid boxes and soft packs"
+authors:
+  - name: "The Last Ten contributors"
+type: software
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/AlexYeh-Z/the-last-ten"
+url: "https://github.com/AlexYeh-Z/the-last-ten/releases/tag/v1.0.0"
+keywords:
+  - everyday physics
+  - tissue paper
+  - packaging
+  - friction
+  - open science
+  - reproducible research

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.webp binary
+*.pdf binary
+data/* linguist-generated=true
+figures/*.svg linguist-generated=true
+index.html linguist-generated=true
+models/*.stl binary linguist-generated=true

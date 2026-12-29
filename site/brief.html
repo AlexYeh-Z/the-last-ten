@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>The Last Ten | Field guide</title>
+<style>
+@font-face{font-family:Source;src:url(font:source) format('woff2');font-display:block}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--ink:#123344;--soft:#435e68;--teal:#08705d;--large:#974600;--blue:#155e8c;--rule:#bfcfce;--paper:#fcfbf6}
+body{margin:0;color:var(--ink);font:11.35pt/1.435 "Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:210mm;height:296.6mm;position:relative;padding:12.7mm 16mm 16mm;break-after:page}
+section:last-of-type{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;font-size:9.6pt;line-height:1.38;font-weight:550;color:var(--soft)}
+header{padding-bottom:3.2mm;border-bottom:1.2pt solid var(--ink);margin-bottom:6.7mm}
+header span:last-child{color:var(--teal)}
+footer{position:absolute;bottom:9.5mm;left:16mm;right:16mm;border-top:1px solid var(--rule);padding-top:3mm;font-size:9.3pt}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font:normal 28pt/1.08 Source,Georgia,serif;letter-spacing:-.023em;text-wrap:balance}
+h1{font-size:42pt;letter-spacing:-.036em}
+h3{font-size:13.4pt;line-height:1.2;letter-spacing:-.013em;margin:4.8mm 0 1.5mm}
+p+p{margin-top:2.3mm}
+.lead{color:var(--soft);font-size:12.85pt;line-height:1.37;margin:3.2mm 0 4.6mm}
+.hero{font:normal 16pt/1.31 Source,Georgia,serif;letter-spacing:-.012em;margin:3.7mm 0 5.5mm}
+a{color:var(--blue);text-underline-offset:.15em}
+figure{margin:4.4mm 0 3.5mm}
+figure img{display:block;width:100%}
+figcaption,.fine{font-size:9.8pt;color:var(--soft);line-height:1.42;margin-top:2.4mm}
+.duo,.columns{display:grid;grid-template-columns:1fr 1fr;gap:5.8mm}
+.duo{gap:3mm}.duo img{width:100%;display:block}
+.call,.caution{margin-top:4.5mm;padding:3.8mm 4.6mm;background:#e5f1ec;color:#124d46;font-size:11.1pt}
+.caution{background:#faf0e4;color:#713813}
+table{width:100%;border-collapse:collapse;margin:3.3mm 0 4mm;font-size:10.8pt;line-height:1.34}
+th,td{border-bottom:1px solid var(--rule);padding:2.15mm 1.5mm;text-align:right}
+th{font-weight:600;color:var(--soft);font-size:10pt}
+th:first-child,td:first-child{padding-left:0;text-align:left}
+th:last-child,td:last-child{padding-right:0}
+section{padding-top:12mm}ol{margin:3mm 0 4mm;padding-left:6mm}li{padding-left:1.5mm;margin-bottom:2.5mm}
+small{font-size:9pt;color:var(--soft)}
+header,footer{white-space:nowrap}
+.titlefig{display:flex;justify-content:center;align-items:end;gap:5mm;margin:0 auto 2mm}
+.titlefig div{text-align:center;width:42%;font-weight:600}
+.titlefig svg{width:100%;height:auto}
+.titlefig div:first-child{color:var(--large)}.titlefig div:last-child{color:var(--teal)}
+.halves{display:flex;justify-content:space-between}
+.worksheet h2{font-size:24pt}
+.worksheet p{font-size:10.3pt;line-height:1.38}
+.worksheet .lead{font-size:11.3pt;margin-bottom:3mm}
+.form{table-layout:fixed;margin:3.5mm 0}
+.form td,.form th{font-size:9.3pt;height:8.6mm;padding:.6mm;border:1px solid #9bb3b2;text-align:center;vertical-align:middle;line-height:1}
+.form th{background:#e8f2ee}
+#run .form td,#run .form th{height:7.65mm}
+.form tr:nth-child(4n+3),.form tr:nth-child(4n+4){background:#f6f8f6}
+.fields{display:flex;gap:5mm;align-items:center;font-weight:600;font-size:10pt}
+.blank{display:inline-block;min-width:14mm;height:8mm;vertical-align:middle;border-bottom:.7pt solid var(--ink)}
+.wide{width:42mm}
+.chinese{font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;line-height:1.65;font-size:11pt}
+.chinese h2,.chinese h3{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:600;letter-spacing:0}
+.chinese h2{margin-bottom:4.5mm}
+#overview .lead{font-size:15pt;line-height:1.4}
+#overview figure.chart{margin-top:5mm}
+#overview h1{font-size:46pt}
+#overview .hero{font-size:15pt}
+.tworules{display:grid;grid-template-columns:1fr 1fr;gap:7mm}
+.tight th,.tight td{padding-block:1.35mm}
+.smallfig{width:93%;margin:4mm auto}
+.ruler{margin:4mm 0 0;width:172mm}
+.ruler svg{width:100%;display:block}
+#bench footer,#run footer{font-size:9.2pt}
+</style></head><body>
+<section id="overview" data-name="Field guide">
+<header></header><article>
+<h1>The Last Ten</h1>
+<p class="lead">One hand, one tissue. Why does the box come along for the ride, or the next sheet vanish into it?</p>
+<div class="titlefig"><div>@@BEFORE@@Original box</div><div>@@AFTER@@Secured base and raised shelf</div></div>
+<p class="hero">Hold the package down for one diagnostic pull. If the next sheet still comes up short, extra weight alone may miss the problem.</p>
+<figure class="chart"><img src="chart:failures" alt="Lift, multiple feed, tear, missing or short tip."></figure>
+<div class="columns">
+<div><h3>For a rigid box</h3><p>Keep the dispensing film intact. Try a centred pull. Test a raised shelf separately from any change in weight.</p></div>
+<div><h3>For a soft pack</h3><p>Try a holder that captures the sealed ends. Check whether the film rises locally while the base stays put.</p></div>
+</div>
+<p class="call">This guide combines published tests with a static model. The drawings show a calculated example with ten left. The two worksheets await your measurements.</p>
+</article><footer></footer></section>
+<section data-name="The observation window"><header></header><article>
+<h2>Start before the last ten</h2>
+<p class="lead">A study of eight 150-sheet film packs gives us a reason to watch sooner. Count the sheet about to be pulled.</p>
+<figure><img src="chart:window" alt="The four lift positions occurred with 14, 20, 5 and 15 left."></figure>
+<h3>Read from a full pack toward empty</h3>
+<p>At pull 137, the previous 136 sheets are gone. That leaves 14, including the one in hand. The four reported lift positions convert to <b>14, 20, 5 and 15</b> left. A camera switched on with ten left would capture just one of those positions.</p>
+<table class="tight"><thead><tr><th>Start watching with</th><th>Reported lifts in view</th><th>First drops in view</th></tr></thead>
+<tbody><tr><td>10 left</td><td>1 of 4</td><td>0 of 6</td></tr><tr><td>20 left</td><td>4 of 4</td><td>1 of 6</td></tr><tr><td>60 left</td><td>4 of 4</td><td>6 of 6</td></tr></tbody></table>
+<h3>Two failures on different schedules</h3>
+<p>In each comparison design C1 to C4, the first fallback preceded the reported lift by 12 to 39 positions. Examples E2 and E3 also had fallbacks without a recorded lift. This is a useful diagnostic clue. It does not establish a cause.</p>
+<p class="fine">The source gives the first fallback and the total count, without the later positions. E and C differ in the sheet, film and opening. The data cannot isolate one design feature. <a href="https://patents.justia.com/patent/11464370">US 11,464,370 B2, Table 1</a>.</p>
+</article><footer></footer></section>
+<section data-name="Part I / Pull direction"><header></header><article>
+<h2>Can the base stay still?</h2>
+<p class="lead">Pulling on a slant reduces the upward component. It also gives the pack a reason to slide or tip.</p>
+<figure><img src="chart:angle" alt="The model predicts a higher support boundary for an oblique pull at constant load."></figure>
+<h3>Try the same effective pull at two angles</h3>
+<p>Take a hypothetical 50 gram-force (gf) load and a friction coefficient of 0.5. A centred vertical pull needs more than 50 g of supported mass. At 30° from vertical, the upward component falls to 43.3 gf. Resisting 25 gf sideways needs another 50 gf of normal load. The new boundary is <b>93.3 g</b> when sliding sets the limit.</p>
+<p>A 65 g assembly clears the first check and misses the second. This illustrates why a loose heavy mat and an attached base do different jobs. A mat can improve friction. Only mass that must rise with the pack resists a straight lift.</p>
+<h3>When the result can reverse</h3>
+<p>The comparison holds the size of the force fixed. If the angle lets the sheet escape a rough edge at a much smaller force, it can help. In this example the slanted load would need to fall below <b>26.8 gf</b> to beat the vertical boundary.</p>
+<p class="caution">These are onset conditions. They cannot tell you how far the box travels. The model treats a soft pack as a single body. Film tenting should be noted separately.</p>
+<p class="fine">Use a fixed camera and a dry, clean surface. Report the first motion you see. Do not infer the force from a slow kitchen scale reading during a quick pull.</p>
+</article><footer></footer></section>
+<section data-name="Part II / The handoff"><header></header><article>
+<h2>How far must the tip travel?</h2>
+<p class="lead">The outgoing leaf must bring the next one through the gap and leave enough paper above the opening to grip.</p>
+<figure><img src="chart:brackets" alt="One shelf and a pair of supports let the stack rise without extra weight."></figure>
+<h3>Separate mass from clearance</h3>
+<p>Suppose a clean transfer can carry a tip 60 mm beyond the top of the stack after recoil. At a 53 mm gap, only 7 mm remains outside. Moving the shelf up 20 mm leaves 27 mm. These are conditional lengths, assuming the sheet has separated intact and the mouth stays still.</p>
+<table class="tight"><thead><tr><th>Ten left in the reference box</th><th>Total mass</th><th>Base margin</th><th>Tip</th></tr></thead>
+<tbody><tr><td>A / Original</td><td>46.5 g</td><td>-3.5 g</td><td>7 mm</td></tr><tr><td>B / Attach 100 g</td><td>146.5 g</td><td>+96.5 g</td><td>7 mm</td></tr><tr><td>C / Raise shelf 20 mm</td><td>46.5 g</td><td>-3.5 g</td><td>27 mm</td></tr><tr><td>D / Both</td><td>146.5 g</td><td>+96.5 g</td><td>27 mm</td></tr></tbody></table>
+<p>At 50 gf straight up, only D clears both checks in this example. If the original shell already weighs enough, the shelf alone could be sufficient. If the gap is already small, a secure holder alone may help more.</p>
+<h3>Keep the film when testing</h3>
+<p>In a historical comparison of 200-sheet cartons, five bare ovals averaged 7.8 missing tips and 4.6 short tips per box. Ten film slits recorded none of either. The trial counted a protruding tip under 20 mm as short. <a href="https://patents.google.com/patent/US5316177A/en">US 5,316,177, examples</a>.</p>
+</article><footer></footer></section>
+<section data-name="Trade-offs"><header></header><article>
+<h2>What both checks leave out</h2>
+<p class="lead">The model can ask if the base has support and the next tip has room to emerge. The sheet still needs to separate without tearing.</p>
+<figure><img src="chart:coverage" alt="Model coverage by mass and approach travel under a vertical pull."></figure>
+<h3>The upper right is a stress test</h3>
+<p>We varied empty mass, paper weight, stack thickness, friction, force, gap and reach. In the film model the cover also follows the stack. Each cell asks how many settings cleared all ten support checks and all nine tip checks. The percentages depend on the chosen ranges.</p>
+<p>In the soft pack, a 100 g attachment and up to 20 mm less gap cover the whole selected grid. If just one quarter of that weight follows the film, coverage falls to 2,880 of 5,184 settings. The first number is not a prediction of perfect dispensing.</p>
+<div class="columns"><div><h3>Count actual sheets out</h3><p>A second tip above the slot can stay put. Count a double even if one of the two tissues tears. An <a href="https://patents.justia.com/patent/5118554">interleaved towel test</a> recorded both outcomes separately.</p></div><div><h3>Keep tears independent</h3><p>An <a href="https://patents.google.com/patent/US5415320A/en">upright box study</a> reported fewer tears with an X cut than a slit at two mills. It tested the first 20 sheets. Measure the last ten separately.</p></div></div>
+<p class="fine">If a raised floor pinches the stack, the assumed force and reach can both change. Return to the original clearance and try a smaller step.</p>
+</article><footer></footer></section>
+<section data-name="Bench setup"><header></header><article>
+<h2>Set up a fair pull</h2>
+<p class="lead">Keep the paper, outlet, table and operator the same within a comparison. Treat the two packaging formats separately.</p>
+<ol>
+<li><b>Define the unit.</b> One folded tissue with all its plies is one set. Keep the same dry paper and interfold direction. A 40 mm starting tip is a convenient trial setting. If it is impractical, choose another length in advance and record it.</li>
+<li><b>For a rigid box,</b> keep the same shelf and both rails throughout. Move the shelf to the upper level only in C and D. Leave room for the stack to move freely. Stop if the upper ledge catches the paper.</li>
+<li><b>For a soft pack,</b> compare loose top film with settled film. Keep the same frame and do not squeeze the paper. Record what you can see. Leave the gap blank if the wrapper hides the stack. Use a fresh matched pack when a reset would damage the seal.</li>
+<li><b>Attach any test mass</b> low on the holder, equally on both sides, away from the paper. Confirm that it has to move with the base. Do not put weights or loose parts inside a pack. Keep them away from children.</li>
+<li><b>Film the base.</b> Place a ruler alongside, aligned with the direction of travel. Use the same pull speed and angle. Two seconds after release, read the free length of the next tip along the sheet without stretching it.</li>
+</ol>
+<h3>Compare like with like</h3>
+<p>Use page 7 for four blocks of four fresh starts. For pull direction, repeat the complete sheet at each angle using a separate series ID. Use page 8 for runs down to empty. If you want the onset of a problem, start earlier than the last ten.</p>
+<div class="ruler">@@RULER@@</div>
+<p class="fine">Print at 100% on A4. Verify the 100 mm span with a real ruler before use. The shaded part marks a 20 mm grip target. The 30° line is relative to the vertical.</p>
+<p class="call">One clean pull takes one whole tissue, unassisted, with no base lift. It leaves at least 20 mm of the next tip if one remains. Report travel separately, then check how many clean pulls also stayed within 5 mm.</p>
+</article><footer></footer></section>
+<section data-name="Worksheet / Fresh starts" class="worksheet" id="bench"><header></header><article>
+<h2>One pull per reload</h2>
+<p class="lead">Start each row with ten sheets and the same initial tip. Use one format per copy. Follow the printed order. Enter a short letter ID and use box or pack for the format.</p>
+<div class="fields"><label>Format <span class="blank" data-field="bench_kind"></span></label><label>Series ID <span class="blank wide" data-field="bench_series"></span></label></div>
+<p style="margin-top:3mm"><b>A</b> original &nbsp; / &nbsp; <b>B</b> secure 100 g &nbsp; / &nbsp; <b>C</b> close gap up to 20 mm &nbsp; / &nbsp; <b>D</b> both</p>
+<table class="form"><thead><tr><th>Block</th><th>Try</th><th>Arm</th><th>Mass</th><th>Gap</th><th>Angle</th><th>Out</th><th>Tear</th><th>Lift</th><th>Slide</th><th>Next</th><th>Help</th></tr></thead><tbody></tbody></table>
+<p><b>Mass</b> in g before pulling, <b>gap</b> in mm, <b>angle</b> in degrees from vertical, <b>slide</b> in mm. Leave these readings blank if unknown. <b>Out</b> is the number taken, including torn ones removed.</p>
+<p><b>Tear, lift, help</b> use 1 for yes, 0 for no. Mark lift for any base edge off the table. Count a second hand or rethreading as help. <b>Next</b> is the exposed length in mm. Use 0 for hidden, ? if unmeasured. Leave blank only when none came out or none remain.</p>
+<p class="fine">Use another copy for the second format. Record materials and deviations separately. Save the complete, interactive PDF under a new name before exporting.</p>
+</article><footer></footer></section>
+<section data-name="Worksheet / Continuous use" class="worksheet" id="run"><header></header><article>
+<h2>One pack down to empty</h2>
+<p class="lead">One condition throughout. Keep failed attempts. Use another sheet with the same ID and a new starting attempt number when you need more rows.</p>
+<div class="fields"><label>Format <span class="blank" data-field="run_kind"></span></label><label>Series ID <span class="blank wide" data-field="run_series"></span></label><label>Arm <span class="blank" data-field="run_arm"></span></label><label>First try <span class="blank" data-field="run_trial"></span></label></div>
+<table class="form"><thead><tr><th>Row</th><th>Left</th><th>Mass</th><th>Gap</th><th>Angle</th><th>Out</th><th>Tear</th><th>Lift</th><th>Slide</th><th>Next</th><th>Help</th></tr></thead><tbody></tbody></table>
+<p>Use <b>box</b> or <b>pack</b> and A, B, C or D as on page 7. <b>Left</b> includes the sheet about to be pulled. Subtract <b>Out</b> for the next row. Keep the count unchanged if nothing came out.</p>
+<p>Enter 1 or 0 for tear, base lift and help. <b>Next</b> in mm, 0 for hidden, ? if unknown, blank if no handoff applies. Mass in g, angle in degrees, gap and slide in mm are optional.</p>
+<p class="fine">Keep consecutive rows together. Only compare complete runs as packs. Use <a href="https://github.com/AlexYeh-Z/the-last-ten/blob/v1.0.0/docs/REPRODUCE.md">the local converter</a> to transfer filled rows into a CSV for the lab.</p>
+</article><footer></footer></section>
+<section data-name="中文摘要" class="chinese" lang="zh-Hans"><header></header><article>
+<h2>最后十抽</h2>
+<p class="lead">抽一张，盒子却跟了起来。用另一只手按住盒子，下一张又可能缩回去。这两件事可以分开查。</p>
+<figure><img src="chart:failures" alt="带盒、连抽、撕破和下一张回落"></figure>
+<h3>先看哪里出了问题</h3>
+<p><b>底部跟手。</b>先从开口中心竖直抽。若仍被带起，试能扣住盒身或软包封边的底座。只在桌上垫一个重物，提起纸盒时重物仍留在原处，就不能提供向下的配重。</p>
+<p><b>下一张不够抓。</b>硬盒试托高纸叠，软包试轻轻收拢顶部余膜。若变得更难抽，恢复原状。露出两个纸头不等于连抽，实际取走两张及以上才算。破纸要单独记。</p>
+<h3>从哪一抽开始看</h3>
+<p>一项软包专利试验给出八种设计，每包 150 抽。四种对照包装记录到带起时，按抽前余量计分别还剩 14、20、5、15 张。四种的首次回落都更早。若要观察起点，建议从更多余量开始。测试的纸张、薄膜和开口同时变化，不能单独归因于某项设计。</p>
+<p>本项目把 7,776 组假设参数用于静力和露纸几何计算。硬盒示例中，配重让盒底稳定，但纸头仍只露出 7 毫米。再托高 20 毫米，计算外露变成 27 毫米。这些是条件推算，项目没有新增实物测量。</p>
+<h3>如何填表</h3>
+<p>第 7 页每次装回十张。A 原样，B 固定配重 100 克，C 净距最多缩短 20 毫米，D 两者都做。第 8 页用同一包连续抽，按真实取走数扣减。硬盒填 box，软包填 pack。Tear 破纸、Lift 底部离桌、Help 辅助，有填 1，无填 0。Next 填松手两秒后露纸毫米数，未露填 0，未测填 ?，未抽出或已抽空留白。</p>
+<p class="call">单手完整取一张，盒底不离桌，下一张露出至少 20 毫米，才计一次成功。末张免测露纸。平移再单列。<a href="https://github.com/AlexYeh-Z/the-last-ten/blob/v1.0.0/docs/zh-CN.md">中文指南和依据</a></p>
+</article><footer></footer></section></body></html>

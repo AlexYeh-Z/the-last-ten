@@ -1,0 +1,8 @@
+window,boxes,sets_per_box,none_per_box,short_per_box,total_per_box
+poly_slit,10,200,0,0,0
+plain_oval,5,200,7.8,4.6,12.4
+paper_1,10,200,0.8,0.9,1.7
+paper_2,8,200,0.6,0.1,0.7
+paper_3,10,200,0.7,0.1,0.8
+paper_4,8,200,0.1,0.3,0.4
+paper_5,9,200,1.6,0.4,2.0

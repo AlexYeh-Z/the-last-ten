@@ -1,0 +1,11 @@
+mode,series,trial,kind,arm,left,mass_g,gap_mm,angle_deg,out,tear,lift,slide_mm,next_mm,assist
+bench,Mock,1,box,A,10,46.5,53,0,1,0,1,0,7,0
+bench,Mock,2,box,B,10,146.5,53,0,1,0,0,0,0,0
+bench,Mock,3,box,D,10,146.5,33,0,1,0,0,3,27,0
+bench,Mock,4,box,C,10,46.5,33,0,1,1,0,0,?,0
+run,Mock,1,pack,A,6,,,30,2,0,1,20,12,0
+run,Mock,2,pack,A,4,,,30,0,1,0,0,,0
+run,Mock,3,pack,A,4,,,30,1,0,0,0,21,1
+run,Mock,4,pack,A,3,,,30,1,0,0,2,?,0
+run,Mock,5,pack,A,2,,,30,1,0,0,6,20,0
+run,Mock,6,pack,A,1,,,30,1,0,0,0,,0

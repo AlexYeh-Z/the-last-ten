@@ -1,0 +1,5 @@
+id,shape,area_mm2,edge,thickness_mm,mean_peak_gf
+E6,circle,1140,rounded,3.18,44
+E7,circle,1140,square,3.18,53
+E10,triangle,838,square,3.18,75
+E11,triangle,838,rounded,3.18,49

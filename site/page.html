@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The Last Ten</title>
+<style>@@CSS@@</style>
+</head>
+<body id="top">
+<header>
+<a href="#top" class="mark" aria-label="The Last Ten"><svg aria-hidden="true" viewBox="0 0 64 48" width="64" height="48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="M6 23H57V43H6Z" fill="#d6ede6"/><path d="M28 24Q28 13 13 8Q25 3 32 6T50 5Q38 12 37 24Z" fill="#fcfbf6"/><path d="M30 19L25 9M12 37H46M17 33H52M20 23H44"/></svg></a>
+<nav><a href="#lab">[[Compare|对照]]</a><a href="#evidence">[[Evidence|证据]]</a><a href="#record">[[Record|记录]]</a><button id="lang" lang="zh-Hans">中文</button></nav>
+</header>
+<main>
+<h1>[[The Last Ten|最后十抽]]</h1>
+<p class="lead">[[One hand, one tissue. Can the pack stay put and leave the next tip within reach?|单手抽一张。包装能否留在桌面，下一张也刚好够抓？]]</p>
+<section id="lab" aria-label="Comparison">
+<div class="desk">
+<div class="row">
+<div class="choices" id="format"><button data-kind="box" aria-pressed="true">[[Rigid box|硬盒]]</button><button data-kind="pack" aria-pressed="false">[[Soft pack|软包]]</button></div>
+<span class="note">[[Model|模型]] · <span id="forceLabel"></span></span>
+</div>
+<div class="pair headings"><strong class="before">[[As packed|原包装]]</strong><strong class="after" id="treatment"></strong></div>
+<div class="pair" id="drawing" role="img" aria-describedby="reading"></div>
+<div class="readings" id="readings"></div>
+<div id="rail"><output id="position" aria-live="off"></output><label class="track"><span class="sr">[[Pull position|抽取位置]]</span><input type="range" id="step" min="0" max="19" value="10" step="1"><span class="row"><span>[[20 left|余 20 张]]</span><span>[[Last sheet|最后一张]]</span></span></label>
+<button id="play" class="play"></button></div>
+<p id="reading" class="note"></p>
+</div>
+<aside>
+<h2>[[Change the pull|换个抽法]]</h2>
+<div id="pulls"></div>
+<h2>[[Change the package|改变包装]]</h2>
+<div id="mods"></div>
+<p id="actual" class="note"></p>
+<div class="presets row"><button class="text" id="default">[[Reset|重置]]</button><button class="text" id="comparePull">[[Test the angle alone|只比较角度]]</button></div>
+</aside>
+</section>
+<details id="assumptions"><summary>[[Set the load, gap and tissue properties|设置抽力、间隙与纸张参数]]</summary>
+<p>[[These inputs describe a hypothetical pack. Both sides share the values below. Measure your own before treating a margin as useful. The baseline gap is the free distance from the stack to the outlet with 20 left.|以下为设想参数，两侧共用。间隙指剩 20 张时纸面到开口的净距。要用余量做决定，请先实测自家纸盒。]]</p>
+<div id="loadSettings"></div>
+<p>[[Use gram-force (gf) for the effective peak on the whole assembly. Reach is the distance the next sheet could advance beyond the stack, after recoil. Estimate it from a stable, successful handoff as gap plus exposed length. gf and g measure different things.|gf 是作用于整个包装的等效峰值力，g 是质量。传递长度指下一张扣除回缩后能超出纸叠的长度，可用稳定单抽时的间隙加外露长度估计。]]</p>
+</details>
+<section id="strip">
+<h2>[[Ten pulls, nine handoffs|十次抽纸，九次交接]]</h2>
+<p id="verdict"></p>
+<div class="scroll"><table id="timeline"></table></div>
+<p class="note">[[Each column starts again at the stated count. Select a number to jump there. “Both” means positive support margin and enough tip, with the tip check skipped at one. Tears and multiples need a physical trial.|每列从指定余量重新开始，点击数字跳转。两项通过指支撑余量为正且露纸够长，最后一张免测露纸。连抽与撕破要用实物确认。]]</p>
+<button class="text" id="saveModel">[[Export both scenarios|导出两组计算]]</button>
+</section>
+<section id="explain">
+<h2>[[Which part moved?|哪里动了？]]</h2>
+<div class="two">
+<article><h3>[[The base comes up|包装跟手]]</h3><p>[[Try pulling through the centre. If the base still rises, test a holder that captures the box or the pack at its seams. A loose heavy mat stays on the table when the box leaves it.|试着沿开口中心竖直抽。仍被带起时，试用能扣住盒身或软包封边的底座。只垫一块重垫子，提盒时垫子仍留在桌上。]]</p>
+<p id="boundary"></p></article>
+<article><h3>[[The next tip disappears|下一张缩回去]]</h3><p>[[Keep the original opening. Bring the stack closer in a rigid box. In a soft pack, gently settle excess film without squeezing the stack. Stop if the drag increases.|保留原开口。硬盒里可以托高纸叠，软包可轻轻收拢多余薄膜，避免挤压纸叠。如果抽取变紧就停止。]]</p><p id="capture"></p></article>
+<article><h3>[[Two sheets come out|一抽好几张]]</h3><p>[[Two tissues removed count as a multiple even if one tore. Two exposed tips alone do not count. Check for a damaged insert or misplaced fold before changing the opening.|取走两张就记连抽，即便其中一张撕破。只露出两个纸头不算连抽。先查看开口衬片是否破损、纸叠是否错位，再考虑换开口。]]</p></article>
+<article><h3>[[One sheet tears|纸被扯破]]</h3><p>[[Try a broader dry grip and a straight pull. Compare a smooth replacement rim on a test holder. Keep counting short tips and doubles, even if tears stop.|试着用干手多捏住一点纸，直线抽取。可在试验盒上对比光滑孔边。即便不再破纸，也要继续记录短头和连抽。]]</p></article>
+</div>
+<details><summary>[[How the two checks work|计算方法和限制]]</summary>
+<p>[[The angle is measured from vertical. With a centred load F, base half-width b, opening height h and friction coefficient μ, the support boundary in gram equivalents is|角度从竖直方向量起。居中受力 F，半底宽 b，开口高度 h，摩擦系数 μ，支撑临界质量用克表示为]]</p>
+<p class="formula">F × [cos θ + sin θ × max(1/μ, h/b)]</p>
+<p>[[Subtract that boundary from the total mass. A positive margin clears a static test. Otherwise sliding, edge lift or vertical lift can begin. The check cannot predict travel or local wrinkling. Oblique pulls can change the actual load. The base comparison keeps it fixed.|用总质量减去临界值。余量为正时通过静力检查，否则可能开始滑动、翘边或整盒提起。不能推算实际移动距离或局部起皱。斜抽可能改变实际受力，此处对照保持受力大小不变。]]</p>
+<p>[[Predicted tip is reach minus gap, floored at zero. This assumes one intact transfer and a stationary opening. The gap change leaves at least 3 mm at 20 sheets, a modelling choice. The stack is enlarged in the drawing. The grip ruler and gap share a scale. The swept frames are explanatory.|外露长度取传递长度减间隙，最小为零，假设交接完整且开口固定。模型设定剩 20 张时至少留 3 毫米余隙。剖面放大了纸叠，标尺与间隙采用相同尺度。动画用于解释过程。]]</p>
+</details>
+</section>
+<section id="evidence">
+<h2>[[How early should you start watching?|从哪一抽开始看？]]</h2>
+<p>[[A published film-pack test listed eight designs of 150 tissues. Move the observation window. A dot marks the first drop back, a triangle the reported lift position. A blank means no such event was reported. The two sets also differ in paper and film.|一项公开试验记录了 8 种 150 抽软包。调整观察区间，圆点表示首次回落，三角形表示记录到的带包位置。空白表示未报告该事件。两组纸材与包装膜也有差别。]]</p>
+<div id="windowRange"></div><div id="eventmap"></div>
+<p id="captured"></p>
+<p>[[These are reported positions, not replicated probabilities. We count the sheet in hand. Later drops have no reported positions.|这些是报告的位置，没有足够信息估计发生概率。余量包括正要抽的那张，后续回落的具体位置未知。]] <a href="https://patents.justia.com/patent/11464370">[[Film pack, Table 1|软包原表 1]]</a></p>
+<div class="two">
+<article><h3>[[The cardboard box|硬盒的开口]]</h3>
+<p>[[Across seven openings in 60 cartons, five plain ovals averaged 7.8 missing and 4.6 short tips per box. Ten film slits recorded neither. All 200 tissues were used. The original test called less than 20 mm short.|60 盒、7 种开口。5 盒裸椭圆口平均每盒有 7.8 次无纸头、4.6 次纸头过短。10 盒薄膜单缝两项均未记录到。每盒 200 抽，短头门槛为 20 毫米。]] <a href="https://patents.google.com/patent/US5316177A/en">[[Carton test|硬盒试验]]</a></p></article>
+<article><h3>[[The first twenty|最前面二十抽]]</h3>
+<p>[[A different upright carton trial counted fewer tears with an X than a straight slit at two mills. It tested the first 20 sheets. No last-ten tear rate follows from that. A towel test also separated multiple tips from multiple sheets out.|另一项立式纸盒试验中，两家工厂的 X 形切口组都比直缝组更少撕破，测的是前 20 抽，不能推断最后十抽的破纸率。另一项擦手纸试验还区分了多头和连抽。]] <a href="https://patents.google.com/patent/US5415320A/en">[[Tears|撕破]]</a> · <a href="https://patents.justia.com/patent/5118554">[[Multiple feed|连抽]]</a></p></article>
+</div>
+</section>
+<section id="record">
+<h2>[[Record a real pull|实测一抽]]</h2>
+<p>[[Use one hand. Two seconds after release, measure the next tip along the paper without pulling. A missing tip is 0 mm. Log assistance even if the attempt succeeds.|用一只手抽。松开两秒后，沿纸面量下一张的露出长度，不要拉伸。没露头就填 0 毫米。若有辅助，即使抽出来也要记。]]</p>
+<details><summary>[[Trial order and scoring|试验顺序与计分]]</summary>
+<p>[[For independent bench tests, reload ten sheets before every attempt. Give each block a new ID. Use ABCD conditions in these four orders. A is the original setup, B adds a secured 100 g, C brings the opening and stack up to 20 mm closer, D does both. Measure the actual mass and gap.|独立试抽时，每次装回十张，四轮分别使用不同编号。A 为原始，B 固定增加 100 克，C 让开口与纸叠靠近最多 20 毫米，D 两者同时做。实测总质量和净距。]]</p>
+<p class="formula">ABDC &nbsp; BCAD &nbsp; CDBA &nbsp; DACB</p>
+<p>[[For a continuous run, start with at least 20. Each pack gets a new ID and a single condition. Keep missed attempts and subtract the number actually removed. A clean pull takes exactly one intact tissue with no assistance or lift and leaves enough of the next one if present. The optional steady check also limits travel to 5 mm.|连续试验建议至少从剩 20 张开始，每包使用新编号，同一包条件固定。保留失败尝试，按实际取走数扣减。单抽成功需无辅助、未带起、完整取一张，下一张存在时要够抓。平稳单抽另要求平移不超过 5 毫米。]]</p>
+</details>
+<form id="entry" novalidate>
+<fieldset><legend>[[Trial|试验]]</legend><div class="cells">
+<label>[[Protocol|试验方法]]<select name="mode"><option value="bench" data-zh="独立重装">Reload</option><option value="run" data-zh="连续抽取">Continuous</option></select></label>
+<label>[[Pack or block ID|纸包或轮次编号]]<input name="series" value="R1" maxlength="24" autocomplete="off"></label>
+<label>[[Attempt|尝试序号]]<input name="trial" value="1" inputmode="numeric"></label>
+<label>[[Package|包装]]<select name="kind"><option value="box" data-zh="硬盒">Rigid box</option><option value="pack" data-zh="软包">Soft pack</option></select></label>
+<label>[[Condition|条件]]<select name="arm"><option value="A" data-zh="A 原始">A · Original</option><option value="B" data-zh="B 加重">B · Mass</option><option value="C" data-zh="C 缩小间隙">C · Gap</option><option value="D" data-zh="D 两项">D · Both</option></select></label>
+<label>[[Sheets left|抽前余量]]<input name="left" value="10" inputmode="numeric"></label>
+</div></fieldset>
+<fieldset><legend>[[Outcome|抽取结果]]</legend><div class="cells">
+<label>[[Sheets out|取走张数]]<input name="out" inputmode="numeric"></label>
+<label>[[Torn?|撕破？]]<select name="tear">@@YN@@</select></label>
+<label>[[Any edge up?|有一角离桌？]]<select name="lift">@@YN@@</select></label>
+<label>[[Assisted?|有辅助？]]<select name="assist">@@YN@@</select></label>
+<label>[[Next tip · mm|露纸 · 毫米]]<input name="next_mm" maxlength="7" inputmode="decimal"></label>
+<label class="check"><input type="checkbox" id="unsure">[[Tip unmeasured|露纸未测]]</label>
+</div>
+<p class="note">[[Count tissues removed, including any torn one removed from the pack. If none left the pack or the pack is empty, leave the tip blank. A lifted film edge alone does not count as the base lifting.|取走张数包括已取走的破纸。未取出或已空包时，露纸留空。仅包装膜被拉高不算底部离桌。]]</p></fieldset>
+<fieldset><legend>[[Optional readings|选填读数]]</legend><div class="cells four">
+<label>[[Total mass · g|总质量 · 克]]<input name="mass_g" inputmode="decimal"></label>
+<label>[[Gap · mm|净距 · 毫米]]<input name="gap_mm" inputmode="decimal"></label>
+<label>[[Angle · °|偏离竖直 · 度]]<input name="angle_deg" inputmode="decimal"></label>
+<label>[[Travel · mm|平移 · 毫米]]<input name="slide_mm" inputmode="decimal"></label>
+</div></fieldset>
+<div class="row wrap"><button class="primary" type="submit">[[Add pull|记下本次]]</button>
+<label class="threshold">[[Grip target · mm|抓取门槛 · 毫米]]<input type="number" min="1" step="1" max="120" id="fieldGrip" value="20"></label>
+</div>
+</form>
+<p class="notice" id="message" role="status"></p>
+<p id="lognote">[[Records stay in this tab until you close or reload it. Export a CSV to keep them. Import appends rows only after checking the entire file.|数据仅在当前标签页保留，关闭或刷新即清除。请导出 CSV 保存。导入会先检查整份文件，再追加记录。]]</p>
+<div class="row wrap" id="logbuttons">
+<button class="text" id="import">[[Import CSV|导入 CSV]]</button><input type="file" id="file" accept=".csv,text/csv" hidden>
+<button class="text" id="export" disabled>[[Export CSV|导出 CSV]]</button>
+<button class="text" id="undo" disabled>[[Undo last addition|撤销最近添加]]</button>
+<button class="text" id="clear" disabled>[[Clear records|清空记录]]</button></div>
+<div id="logsummary"></div>
+<details id="records" hidden><summary>[[Inspect records|查看原始记录]]</summary><div class="scroll" id="raw"></div></details>
+</section></main>
+<footer><a href="#top">[[Back to the box|回到对照]]</a><div><a href="https://github.com/AlexYeh-Z/the-last-ten/blob/v1.0.0/docs/PROTOCOL.md">[[Field protocol|实测方案]]</a> · <a href="https://github.com/AlexYeh-Z/the-last-ten">[[Source and data|源码与数据]]</a></div></footer>
+<script>
+@@SCRIPT@@
+</script></body></html>
